@@ -1,0 +1,8 @@
+﻿.venv/
+__pycache__/
+.snapshots/
+.pytest_cache/
+pytest-cache-files-*/
+*.pyc
+Gotovo.exe
+_tmp*.bmp
